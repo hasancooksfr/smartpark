@@ -1,0 +1,5 @@
+{
+  "name": "SmartPark Dash",
+  "description": "A lightweight, real-time dashboard for an Arduino-based smart parking system featuring live status updates, slot occupancy visualization, and system health monitoring.",
+  "requestFramePermissions": []
+}
